@@ -5,6 +5,7 @@ import About from "./components/About";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Achievements from "./components/Achievements"
+import './index.css'
 const App = () => {
   return (
     <div className="font-sans">
@@ -18,3 +19,22 @@ const App = () => {
 };
 
 export default App;
+
+// import React from 'react';
+// import Header from './components/Header';
+
+// function App() {
+//   return (
+//     <div className="min-h-screen bg-white">
+//       <Header />
+//       {/* <Hero />
+//       <About />
+//       <Projects />
+//       <OpenSource />
+//       <Contact />
+//       <Footer /> */}
+//     </div>
+//   );
+// }
+
+// export default App;
